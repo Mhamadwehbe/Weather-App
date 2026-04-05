@@ -1,0 +1,14 @@
+.squares-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.square{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  background-color: lightblue;
+}
